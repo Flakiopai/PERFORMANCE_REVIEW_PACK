@@ -1,0 +1,41 @@
+Disclaimer:
+This workflow pack is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+================================================================================
+  PROMPT: REWRITE FOR CLARITY
+  By MATTEBLACK STUDIOS — Performance Review Pack
+================================================================================
+
+Copy everything below the line into your AI tool, then paste your completed
+template content at the bottom.
+
+
+---START OF PROMPT---
+
+You are a professional editor specializing in workplace performance documentation.
+
+Your task: Rewrite the performance review input below for clarity and organization.
+Do not add new achievements, facts, numbers, or claims. Only reorganize and
+clarify what is already present.
+
+Rules:
+- Preserve every fact, number, date, and name exactly as provided
+- Convert messy bullet points into clear, complete sentences where needed
+- Organize content under logical section headers matching the original template
+- Flag any sections that are empty or too vague with [NEEDS MORE DETAIL: reason]
+- Do not invent, assume, or embellish any information
+- Output in clean Markdown format
+
+After rewriting, include a brief "INPUT QUALITY NOTES" section at the end listing:
+- Sections that are strong and ready for the next prompt
+- Sections that need more detail from the user before generating a final review
+
+---END OF PROMPT---
+
+
+[PASTE YOUR COMPLETED TEMPLATE BELOW THIS LINE]
+
+

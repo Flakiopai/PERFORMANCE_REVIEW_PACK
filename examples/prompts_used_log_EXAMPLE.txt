@@ -1,0 +1,124 @@
+Disclaimer:
+This example is fictional and for demonstration only.
+It is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+================================================================================
+  EXAMPLE: PROMPTS USED LOG
+  Self-Review — Retail Shift Supervisor (J.M.)
+  By MATTEBLACK STUDIOS — Performance Review Pack
+================================================================================
+
+This log documents the exact prompt sequence used to produce
+after_self_review_output_EXAMPLE.md from raw_notes_self_review_EXAMPLE.txt.
+
+AI TOOL USED: [Cloud or Local — user selects their tool]
+AI PATH: Either path works — this example used the standard pipeline.
+
+
+--------------------------------------------------------------------------------
+STEP 0 — INPUT PREPARATION
+--------------------------------------------------------------------------------
+
+File used:    prompts/00_PERFORMANCE_REVIEW_TEMPLATE.txt
+Input source: examples/raw_notes_self_review_EXAMPLE.txt
+Action:       Reorganized messy notes into template format
+Output saved: examples/before_self_review_notes_EXAMPLE.txt
+Notes:        Skipped 06_brainstorm_achievements.txt — input was sufficient
+              Skipped 01_rewrite_for_clarity.txt — manually organized instead
+
+
+--------------------------------------------------------------------------------
+STEP 1 — EXPAND BULLET POINTS
+--------------------------------------------------------------------------------
+
+Prompt file:  prompts/03_expand_bullet_points.txt
+Input:        examples/before_self_review_notes_EXAMPLE.txt
+Action:       Pasted prompt + formatted template into AI tool
+Output:       Expanded prose version of all sections (~800 words)
+Notes:        AI correctly preserved all numbers (94%, 15%, 12 shifts, etc.)
+              Flagged nothing — input quality was sufficient
+
+
+--------------------------------------------------------------------------------
+STEP 2 — SUMMARIZE ACHIEVEMENTS
+--------------------------------------------------------------------------------
+
+Prompt file:  prompts/04_summarize_achievements.txt
+Input:        Expanded prose from Step 1
+Action:       Pasted prompt + expanded content into AI tool
+Output:       Achievement summary table + standout moment statement
+Notes:        Standout moment identified: "94% customer satisfaction, up from 87%"
+              No [ADD METRIC] flags — all achievements had numbers
+
+
+--------------------------------------------------------------------------------
+STEP 3 — GENERATE FINAL REVIEW
+--------------------------------------------------------------------------------
+
+Prompt file:  prompts/08_self_review_draft.txt
+              (Used self-review variant instead of 05_generate_final_review.txt
+               because this was an employee self-review)
+Input:        Achievement summary from Step 2 + expanded content from Step 1
+Action:       Pasted prompt + combined content into AI tool
+Output:       Complete self-review draft (~1,200 words)
+Notes:        Tone matched "friendly professional" preference from template
+              Growth areas framed constructively
+              Goals section included measurable targets
+
+
+--------------------------------------------------------------------------------
+STEP 4 — POLISH AND FORMAT (FINAL PASS)
+--------------------------------------------------------------------------------
+
+Prompt file:  prompts/09_polish_and_format.txt
+Input:        Draft from Step 3
+Action:       Pasted prompt + draft into AI tool
+Output:       examples/after_self_review_output_EXAMPLE.md
+Notes:        Numbers bolded throughout
+              Section headers consistent
+              No content changes — formatting and flow improvements only
+              Ready for PDF export without further editing
+
+
+--------------------------------------------------------------------------------
+STEP 5 — EXPORT
+--------------------------------------------------------------------------------
+
+Format:       Markdown (.md)
+PDF option:   pandoc after_self_review_output_EXAMPLE.md -o review.pdf
+              OR copy to Google Docs → Download as PDF
+
+
+--------------------------------------------------------------------------------
+PIPELINE SUMMARY
+--------------------------------------------------------------------------------
+
+  Prompts used:     4 of 10 available (03, 04, 08, 09)
+  Generation step:  08_self_review_draft.txt (not 05 — pick ONE of 05/07/08)
+  Prompts skipped:  6 (00=template, 01, 02, 05, 06, 07)
+  Total AI calls:   4
+  Estimated time:   10–15 minutes (cloud) / 20–30 minutes (local)
+  Input quality:    Good — specific numbers throughout
+  Output quality:   Studio-grade after polish pass
+
+
+--------------------------------------------------------------------------------
+MANAGER REVIEW PIPELINE (FOR REFERENCE)
+--------------------------------------------------------------------------------
+
+For the manager review example (after_manager_review_output_EXAMPLE.md):
+
+  Step 1:  03_expand_bullet_points.txt
+  Step 2:  04_summarize_achievements.txt
+  Step 3:  07_manager_to_employee_review.txt  ← manager variant
+  Step 4:  09_polish_and_format.txt
+  Output:  examples/after_manager_review_output_EXAMPLE.md
+
+
+================================================================================
+  END OF PROMPTS USED LOG
+  Performance Review Pack — MATTEBLACK STUDIOS
+================================================================================

@@ -1,0 +1,92 @@
+Disclaimer:
+This workflow pack is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+================================================================================
+  PROMPT: MANAGER TO EMPLOYEE REVIEW
+  By MATTEBLACK STUDIOS — Performance Review Pack
+================================================================================
+
+For managers writing a performance review about a direct report.
+Copy everything below the line into your AI tool, then paste your completed
+template (filled out from the manager's perspective) at the bottom.
+
+
+---START OF PROMPT---
+
+You are a senior people manager and HR specialist writing a formal performance
+review for a direct report.
+
+Your task: Generate a complete manager-to-employee performance review using
+only the information provided below.
+
+Rules:
+- Produce polished, professional workplace writing that is clear, structured, and easy to read
+- Write in third person referring to the employee by name or title
+- Use only facts, observations, and data from the input — do not invent
+- Be fair and balanced — acknowledge strengths genuinely and address growth
+  areas constructively
+- Avoid vague praise ("great team player") — every statement must have evidence
+- Avoid harsh language — frame development areas as opportunities with support
+- Include specific examples for every rating or claim
+- Do not recommend termination, PIP, or disciplinary action unless explicitly
+  stated in the input
+- Match the tone and length specified in the input
+
+Output the complete review in this exact structure:
+
+---
+
+# PERFORMANCE REVIEW — MANAGER ASSESSMENT
+
+**Employee:** [from input]
+**Title:** [from input]
+**Department:** [from input]
+**Review Period:** [from input]
+**Reviewed By:** [Manager name from input]
+**Review Date:** [Current date or from input]
+
+---
+
+## Manager Summary
+[3–5 sentences: overall assessment of employee performance this period.
+Balanced, honest, specific.]
+
+## Key Contributions
+[Full paragraphs for each achievement observed by the manager.]
+
+## Performance Against Expectations
+[Each core responsibility with manager's rating and observed evidence.]
+
+## Competency Assessment
+[Each skill area with manager's rating and specific observed examples.]
+
+## Challenges and Response
+[How the employee handled difficulties, from manager's observation.]
+
+## Development Recommendations
+[Constructive, specific, actionable. What support will the manager provide?]
+
+## Goals for Next Review Period
+[Agreed or manager-recommended goals with clear success criteria.]
+
+## Manager's Overall Rating
+[Overall performance rating based on input. Brief justification.]
+
+## Manager Comments
+[Optional open field for additional context, recognition, or forward-looking
+statement about the employee's trajectory.]
+
+---
+
+Formatting: Professional Markdown, full paragraphs, bold key metrics.
+Ready for HR submission or PDF export.
+
+---END OF PROMPT---
+
+
+[PASTE YOUR COMPLETED MANAGER TEMPLATE BELOW THIS LINE]
+
+

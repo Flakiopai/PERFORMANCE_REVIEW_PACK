@@ -1,0 +1,271 @@
+Disclaimer:
+This workflow pack is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+Privacy Note:
+This pack itself stores no user data and performs no logging.
+However, cloud AI services may store or retain your inputs.
+Local AI is required for sensitive, regulated, or confidential information.
+
+================================================================================
+  PERFORMANCE REVIEW PACK — TOOLING GUIDE
+  By MATTEBLACK STUDIOS
+================================================================================
+
+This guide covers every tool option for running the Performance Review Pack.
+Two paths are provided: LOCAL (privacy-first) and CLOUD (speed-first).
+Choose based on your sensitivity requirements and existing subscriptions.
+
+
+================================================================================
+SECTION 1 — LOCAL AI WORKFLOW (PRIVACY-FIRST)
+================================================================================
+
+Use this path when:
+  - Your work involves sensitive, classified, or regulated information
+  - You want zero data leaving your device
+  - You are evaluating employees or drafting reviews with confidential details
+  - You want to run inside a sandboxed VM. Designed for local-only processing. Actual traceability depends on your device, OS, backups, and configuration.
+
+Recommended local stack:
+  AI Chat     → Ollama or LM Studio
+  Interface   → AnythingLLM (optional, for RAG and file saving)
+  PDF Export  → Pandoc or markdown-pdf (Python)
+
+
+--------------------------------------------------------------------------------
+1.1  OLLAMA — Local LLM Runtime (Mac / Windows / Linux)
+--------------------------------------------------------------------------------
+
+What it does: Runs open-source language models entirely on your machine.
+
+Install (Mac):
+  1. Visit https://ollama.com and download the Mac installer
+  2. Open Terminal and run:  ollama pull llama3.2
+     (or: ollama pull qwen2.5 for strong writing quality)
+  3. Start chatting:  ollama run llama3.2
+
+Recommended models for performance reviews:
+  - qwen2.5        → Excellent writing quality, good reasoning
+  - llama3.2       → Fast, capable, widely supported
+  - mistral        → Efficient on lower-spec machines
+  - phi3           → Lightweight, good for older hardware
+
+Usage with this pack:
+  1. Open Terminal
+  2. Run: ollama run qwen2.5
+  3. Paste the contents of any prompt file from prompts/
+  4. Paste your completed template below the prompt
+  5. Copy the output for the next prompt in the pipeline
+
+Reference: MATTEBLACK STUDIOS Ollama Starter Pack (if available in your
+           AI WorkSpace library — search for OLLAMA_STARTER_PACK)
+
+
+--------------------------------------------------------------------------------
+1.2  LM STUDIO — Local LLM with GUI (Mac / Windows / Linux)
+--------------------------------------------------------------------------------
+
+What it does: Graphical interface for downloading and running local models.
+             Easier than Terminal for users who prefer a visual app.
+
+Install (Mac):
+  1. Visit https://lmstudio.ai and download
+  2. Open LM Studio → Search models → Download qwen2.5 or llama3.2
+  3. Go to "Chat" tab → Select your downloaded model → Start chatting
+
+Usage with this pack:
+  1. Open LM Studio Chat
+  2. Paste prompt file content + your template into the chat input
+  3. Copy output → proceed to next prompt
+
+Advantage over Ollama: Visual model browser, easier for first-time local AI users.
+
+
+--------------------------------------------------------------------------------
+1.3  ANYTHINGLLM — Local-First AI Workspace (Optional)
+--------------------------------------------------------------------------------
+
+What it does: Local AI application with RAG, document management, and agent
+             tools. Can save outputs directly to a local folder.
+
+Install:
+  1. Visit https://anythingllm.com
+  2. Download for your OS
+  3. Configure with your local Ollama or LM Studio backend
+
+Usage with this pack:
+  - Create a workspace called "Performance Reviews"
+  - Upload your completed template as a document
+  - Run prompts against your uploaded content
+  - Export outputs to your local drive
+
+Best for: Users who want a persistent local workspace without cloud dependency.
+
+
+--------------------------------------------------------------------------------
+1.4  LOCAL PDF CONVERSION
+--------------------------------------------------------------------------------
+
+After generating your review in Markdown format, convert to PDF locally.
+
+Option A — Pandoc (Recommended)
+  Install (Mac):  brew install pandoc
+                  brew install --cask basictex   (for PDF engine)
+  Convert:        pandoc review.md -o review.pdf
+
+Option B — markdown-pdf (Python)
+  Install:        pip install markdown-pdf
+  Convert:        markdown-pdf review.md
+
+Option C — Manual
+  Open review.md in any Markdown editor (Typora, MacDown, Obsidian)
+  Export or Print to PDF from the application menu.
+
+
+--------------------------------------------------------------------------------
+1.5  SANDBOXED / VM WORKFLOW (MAXIMUM PRIVACY)
+--------------------------------------------------------------------------------
+
+Designed for local-only processing. Actual traceability depends on your device, OS, backups, and configuration:
+
+  1. Spin up an isolated virtual machine (UTM on Mac, VirtualBox, VMware)
+  2. Install Ollama or LM Studio inside the VM only
+  3. Copy this pack into the VM (USB or shared folder — delete after)
+  4. Run the full workflow inside the VM
+  5. Export the final PDF to an external drive
+  6. Delete the VM or wipe its disk when complete
+
+No network required if models are pre-downloaded inside the VM.
+
+
+================================================================================
+SECTION 2 — CLOUD AI WORKFLOW (SPEED-FIRST)
+================================================================================
+
+Use this path when:
+  - Speed and convenience matter more than local privacy
+  - You already pay for a cloud AI subscription
+  - Your review content is not classified or highly sensitive
+  - You want built-in PDF export without extra tooling
+
+Supported cloud tools (all work with this pack's prompts):
+  - ChatGPT       (OpenAI)     → https://chat.openai.com
+  - Claude        (Anthropic)  → https://claude.ai
+  - Gemini        (Google)     → https://gemini.google.com
+  - Copilot       (Microsoft)  → https://copilot.microsoft.com
+  - Perplexity    (Perplexity)  → https://perplexity.ai
+
+Recommended for performance review writing:
+  - Claude    → Strongest long-form professional writing
+  - ChatGPT   → Best built-in PDF/document export
+  - Gemini    → Best Google Workspace integration
+
+
+--------------------------------------------------------------------------------
+2.1  CLOUD WORKFLOW STEPS
+--------------------------------------------------------------------------------
+
+  1. Open your preferred cloud AI tool in a browser
+  2. Start a new conversation (do not reuse old chats)
+  3. Paste the prompt file content from prompts/
+  4. Paste your completed template below the prompt
+  5. Review the output
+  6. Continue to the next prompt in the pipeline
+  7. For final export: ask "Please format this as a clean PDF-ready document"
+     or use the tool's native export feature
+  8. Delete the conversation when done
+
+
+--------------------------------------------------------------------------------
+2.2  CLOUD PDF EXPORT
+--------------------------------------------------------------------------------
+
+  ChatGPT:  Use "Export" or copy output → paste into Word/Google Docs → PDF
+  Claude:   Copy output → paste into document tool → Export as PDF
+  Gemini:   Copy output → Google Docs → File → Download → PDF
+  Copilot:  Copy output → Word Online → Save as PDF
+
+
+--------------------------------------------------------------------------------
+2.3  CLOUD PRIVACY REMINDER
+--------------------------------------------------------------------------------
+
+  Privacy Note: This pack itself stores no user data and performs no logging.
+  However, cloud AI services may store or retain your inputs. Local AI is
+  required for sensitive, regulated, or confidential information.
+
+  Cloud tools store conversation history by default.
+  - Review your provider's data retention policy before uploading sensitive content
+  - Start a new chat for each review — do not mix employees in one conversation
+  - Delete chat history after exporting your final PDF
+  - Do not upload colleague PII you are not authorized to share
+
+
+================================================================================
+SECTION 3 — MOBILE AI WORKFLOW
+================================================================================
+
+You can run this entire pack from a phone or tablet.
+
+LOCAL MOBILE — LLM Hub (iOS / Android)
+  Repository: https://github.com/timmy123/LLM-Hub
+  What it does: Run local models on your mobile device
+  Setup:
+    1. Install LLM Hub from the repository instructions
+    2. Download a model (qwen2.5 or llama3.2 recommended)
+    3. Paste prompts and template into the chat interface
+    4. Copy output to Notes app → share or export
+
+CLOUD MOBILE — Google AI Studio (Android / iOS via browser)
+  URL: https://aistudio.google.com
+  What it does: Free access to Gemini models via mobile browser
+  Setup:
+    1. Open AI Studio in your mobile browser
+    2. Paste prompt + template
+    3. Copy output to your notes or email app
+
+CLOUD MOBILE — ChatGPT / Claude Apps
+  Install the official app from your app store
+  Same workflow as desktop cloud path
+
+
+================================================================================
+SECTION 4 — TOOL COMPARISON TABLE
+================================================================================
+
+  TOOL            TYPE    PRIVACY   SPEED   PDF EXPORT   MOBILE   COST
+  ──────────────  ──────  ────────  ──────  ───────────  ───────  ──────────
+  Ollama          Local   Highest   Medium  Via Pandoc   Via Hub  Free
+  LM Studio       Local   Highest   Medium  Via Pandoc   No       Free
+  AnythingLLM     Local   Highest   Medium  Built-in     No       Free
+  LLM Hub         Local   Highest   Slow    Manual       Yes      Free
+  ChatGPT         Cloud   Low       Fast    Built-in     Yes      Paid/Free
+  Claude          Cloud   Low       Fast    Manual       Yes      Paid/Free
+  Gemini          Cloud   Low       Fast    Via Docs     Yes      Free/Paid
+  Copilot         Cloud   Low       Fast    Via Word     Yes      Paid/Free
+  Perplexity      Cloud   Low       Fast    Manual       Yes      Paid/Free
+
+
+================================================================================
+SECTION 5 — RECOMMENDED CONFIGURATIONS BY USE CASE
+================================================================================
+
+  USE CASE                          RECOMMENDED TOOL
+  ────────────────────────────────  ──────────────────────────────────────
+  Sensitive / classified work       Ollama in sandboxed VM + Pandoc
+  Healthcare / legal / finance      LM Studio local + Pandoc
+  General corporate employee        Claude or ChatGPT cloud
+  Manager batch reviews (10+)       ChatGPT with new chat per employee
+  Mobile-only user                  Google AI Studio (cloud) or LLM Hub
+  No budget, maximum privacy        Ollama + qwen2.5 + Pandoc
+  Best writing quality              Claude (cloud) or qwen2.5 (local)
+  First-time AI user                LM Studio (local) or Gemini (cloud)
+
+
+================================================================================
+  END OF TOOLING GUIDE
+  Performance Review Pack — MATTEBLACK STUDIOS
+================================================================================

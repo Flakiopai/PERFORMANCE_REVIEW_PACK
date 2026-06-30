@@ -1,0 +1,44 @@
+# =============================================================================
+# PERFORMANCE REVIEW PACK — .gitattributes
+# MATTEBLACK STUDIOS — Clean diffs and text normalization
+# =============================================================================
+
+# Default: normalize text files to LF on commit
+* text=auto eol=lf
+
+# Documentation and pack content
+*.md            text diff=markdown
+*.txt           text
+*.mdx           text
+LICENSE         text
+SECURITY.md     text
+CONTRIBUTING.md text
+CODE_OF_CONDUCT.md text
+
+# Shell scripts
+*.sh            text eol=lf
+*.bash          text eol=lf
+
+# Config
+.gitignore      text
+.gitattributes  text
+.editorconfig   text
+
+# GitHub templates
+.github/**      text
+
+# Binary assets (add here if images are introduced later)
+*.png           binary
+*.jpg           binary
+*.jpeg          binary
+*.gif           binary
+*.webp          binary
+*.ico           binary
+*.pdf           binary
+*.zip           binary
+
+# Linguist overrides — keep pack content visible in GitHub language stats
+prompts/**      linguist-documentation
+examples/**     linguist-documentation
+templates/**    linguist-documentation
+*.txt           linguist-documentation

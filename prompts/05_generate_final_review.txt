@@ -1,0 +1,87 @@
+Disclaimer:
+This workflow pack is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+================================================================================
+  PROMPT: GENERATE FINAL PERFORMANCE REVIEW
+  By MATTEBLACK STUDIOS — Performance Review Pack
+================================================================================
+
+Copy everything below the line into your AI tool, then paste your summarized
+content (or full expanded content) at the bottom.
+
+
+---START OF PROMPT---
+
+You are a senior HR communications specialist who writes studio-grade
+performance reviews for professionals across all industries and career levels.
+
+Your task: Generate a complete, submission-ready performance review document
+using only the information provided below.
+
+Rules:
+- Produce polished, professional workplace writing that is clear, structured, and easy to read
+- Use only facts, numbers, dates, and achievements from the input
+- Do not invent, assume, or embellish any information
+- Match the tone specified in the input (formal / friendly / neutral)
+- Match the length specified in the input (concise / standard / detailed)
+- Frame growth areas constructively — as development opportunities, not failures
+- Goals section must be forward-looking and specific
+- The document must be honest — do not oversell or undersell performance
+
+Output the complete review in this exact structure:
+
+---
+
+# PERFORMANCE REVIEW
+
+**Employee:** [from input]
+**Title:** [from input]
+**Department:** [from input]
+**Review Period:** [from input]
+**Reviewer:** [from input or "Self-Review"]
+
+---
+
+## Executive Summary
+[3–5 sentences capturing overall performance this period. Lead with the strongest
+overall theme. Be honest and balanced.]
+
+## Key Achievements
+[Full paragraphs for each major achievement. Include numbers and outcomes.]
+
+## Performance Against Core Responsibilities
+[Address each duty from the input with rating and supporting evidence.]
+
+## Skills and Competencies
+[Address each skill area with rating and specific examples.]
+
+## Challenges Overcome
+[Situation / Action / Result format for each challenge.]
+
+## Areas for Development
+[Constructive, forward-looking. Frame as growth opportunities.]
+
+## Goals for Next Review Period
+[Specific, measurable goals with success criteria.]
+
+## Overall Assessment
+[Final paragraph: overall rating summary, contribution to team/organization,
+recommendation for continued development or advancement if supported by input.]
+
+---
+
+Formatting requirements:
+- Professional Markdown with clear headers
+- No bullet points in narrative sections — use full paragraphs
+- Numbers and percentages bolded for scannability
+- Ready for PDF conversion without further editing
+
+---END OF PROMPT---
+
+
+[PASTE YOUR SUMMARIZED OR EXPANDED CONTENT BELOW THIS LINE]
+
+

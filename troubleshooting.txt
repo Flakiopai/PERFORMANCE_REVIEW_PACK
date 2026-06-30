@@ -1,0 +1,232 @@
+Disclaimer:
+This workflow pack is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+================================================================================
+  PERFORMANCE REVIEW PACK — TROUBLESHOOTING
+  By MATTEBLACK STUDIOS
+================================================================================
+
+Common problems and fixes. Read the section that matches your issue.
+
+
+================================================================================
+SECTION 1 — TEMPLATE AND INPUT PROBLEMS
+================================================================================
+
+PROBLEM: "I don't know what to write in the template"
+FIX:
+  - Start with templates/raw_notes_template.txt — capture rough notes first
+  - Run prompts/06_brainstorm_achievements.txt with just your job title
+  - Look at examples/raw_notes_self_review_EXAMPLE.txt for reference
+  - Ask yourself: What did I do this period that nobody else could have done?
+  - List 3 projects, 3 wins, and 3 challenges — that is enough to start
+
+PROBLEM: "My template answers are too vague"
+FIX:
+  - Add numbers: "Improved sales" → "Increased Q3 sales by 18% ($42K)"
+  - Add dates: "Led a project" → "Led the CRM migration project (Mar–Aug)"
+  - Add names of tools, systems, or teams involved
+  - Re-run prompts/01_rewrite_for_clarity.txt and ask the AI to identify
+    gaps in your input
+
+PROBLEM: "I filled out the template wrong or incomplete"
+FIX:
+  - You do not need to start over — paste what you have into
+    prompts/01_rewrite_for_clarity.txt and ask the AI to identify missing
+    sections and suggest what to add
+  - Cross-reference templates/INPUT_performance_review_BLANK.txt section
+    headers against your completed file (same structure as prompts/00)
+
+PROBLEM: "My job is too complex or niche for a generic template"
+FIX:
+  - Use prompts/06_brainstorm_achievements.txt with a detailed role description
+  - Add a "SPECIALIZED CONTEXT" section at the bottom of your template with
+    industry-specific terminology and project names
+  - Run prompts/02_rewrite_for_tone.txt and specify your industry
+
+
+================================================================================
+SECTION 2 — AI OUTPUT QUALITY PROBLEMS
+================================================================================
+
+PROBLEM: "The output looks generic or boilerplate"
+FIX:
+  - Your input is too vague — add more specific achievements with numbers
+  - Re-run prompts/04_summarize_achievements.txt with instruction:
+    "Be specific. Use the exact numbers and project names from my input."
+  - Compare your output against examples/after_self_review_output_EXAMPLE.md
+
+PROBLEM: "The output is too long"
+FIX:
+  - Add to prompts/09_polish_and_format.txt:
+    "Condense to no more than 2 pages. Keep all key achievements."
+  - Or run prompts/04_summarize_achievements.txt again with:
+    "Summarize each achievement in one sentence maximum."
+
+PROBLEM: "The output is too short"
+FIX:
+  - Re-run prompts/03_expand_bullet_points.txt before generating
+  - Add more detail to your template — the AI can only work with what you give it
+  - Run prompts/05_generate_final_review.txt (or 07/08 for role-specific output) with:
+    "Expand each section with full paragraphs. Target 3–4 pages."
+
+PROBLEM: "The tone is wrong — too formal / too casual"
+FIX:
+  - Re-run prompts/02_rewrite_for_tone.txt
+  - Specify exactly: "Rewrite in a [formal / friendly / neutral] corporate tone"
+  - Then re-run prompts/09_polish_and_format.txt
+
+PROBLEM: "The AI invented achievements I didn't mention"
+FIX:
+  - This is called hallucination — always verify every fact in the output
+  - Add to any prompt: "Only include achievements explicitly stated in my
+    input. Do not invent or assume any facts, numbers, or projects."
+  - Re-run and manually delete any invented content
+
+PROBLEM: "Growth areas / weaknesses section is too harsh"
+FIX:
+  - Re-run prompts/09_polish_and_format.txt with:
+    "Soften the development areas section. Frame as opportunities, not
+    failures. Keep the tone constructive and forward-looking."
+  - Or edit manually — you always have final say over the output
+
+PROBLEM: "First output doesn't look studio-grade"
+FIX:
+  - This is normal on the first pass — run prompts/09_polish_and_format.txt
+  - Compare against examples/ for quality benchmarks
+  - Iterate: "Make the formatting more polished. Add section headers.
+    Improve paragraph flow. Produce polished, professional workplace writing."
+
+
+================================================================================
+SECTION 3 — LOCAL AI PROBLEMS
+================================================================================
+
+PROBLEM: "Ollama / LM Studio won't start"
+FIX (Mac):
+  - Ensure you have enough free disk space (models need 4–8 GB each)
+  - Restart the application
+  - Terminal check: run  ollama list  to verify models are downloaded
+  - Re-download model:  ollama pull qwen2.5
+
+PROBLEM: "Local model is too slow"
+FIX:
+  - Switch to a smaller model: phi3 or llama3.2 (3B parameter versions)
+  - Close other applications to free RAM
+  - In LM Studio: reduce context length in settings
+  - Consider cloud path for this review if time-critical
+
+PROBLEM: "Local model output quality is poor"
+FIX:
+  - Switch to qwen2.5 — best writing quality for local models
+  - Increase context window if your hardware allows
+  - Break long templates into sections and run prompts on each section
+    separately, then combine
+
+PROBLEM: "Pandoc PDF conversion fails"
+FIX:
+  - Install LaTeX engine:  brew install --cask basictex
+  - Try:  pandoc review.md -o review.pdf --pdf-engine=pdflatex
+  - Fallback: use markdown-pdf (pip install markdown-pdf)
+  - Fallback: open review.md in Typora or Obsidian → Export to PDF
+
+PROBLEM: "markdown-pdf gives a formatting error"
+FIX:
+  - Ensure Python 3 is installed:  python3 --version
+  - Reinstall:  pip install --upgrade markdown-pdf
+  - Fallback: use Pandoc instead
+
+
+================================================================================
+SECTION 4 — CLOUD AI PROBLEMS
+================================================================================
+
+PROBLEM: "Cloud AI cut off my output mid-response"
+FIX:
+  - Type "Continue from where you left off" in the same chat
+  - Or break your template into two halves and run prompts on each separately
+  - Upgrade to a paid plan for longer context windows if this happens often
+
+PROBLEM: "Cloud AI refused to help with my review"
+FIX:
+  - Rephrase: "Help me format and polish this professional self-assessment
+    document for my annual review" instead of "write my performance review"
+  - Remove any language that sounds like you are asking the AI to deceive
+    your employer — frame it as formatting and organizing your own work
+
+PROBLEM: "I accidentally mixed two employees in one chat"
+FIX:
+  - Start a new conversation immediately
+  - Do not submit either output — re-run each employee separately
+  - Delete the mixed conversation from your chat history
+
+PROBLEM: "PDF export from cloud tool looks bad"
+FIX:
+  - Copy the Markdown output into Google Docs or Word
+  - Apply a clean professional font (Arial, Calibri, or Georgia)
+  - Set margins to 1 inch, line spacing to 1.15
+  - Export to PDF from the document tool instead of the AI tool
+
+
+================================================================================
+SECTION 5 — MOBILE PROBLEMS
+================================================================================
+
+PROBLEM: "LLM Hub won't load a model on my phone"
+FIX:
+  - Ensure you have 6+ GB free storage
+  - Try a smaller model (phi3 or llama3.2 1B)
+  - Check the LLM Hub GitHub repo for device-specific requirements:
+    https://github.com/timmy123/LLM-Hub
+
+PROBLEM: "Pasting long prompts on mobile is awkward"
+FIX:
+  - Fill the template on your phone in Notes or any text app
+  - Email or AirDrop the completed template to your desktop
+  - Run the prompt pipeline on desktop, export, send back to phone
+
+
+================================================================================
+SECTION 6 — PRIVACY AND SECURITY PROBLEMS
+================================================================================
+
+PROBLEM: "I'm worried about sensitive data in cloud AI"
+FIX:
+  - Switch to the local AI path immediately (see tooling.txt)
+  - Run inside a sandboxed VM for maximum isolation
+  - Anonymize your template: replace real names with Role A, Project X, etc.
+  - The AI does not need real names to produce a quality review
+
+PROBLEM: "I need to delete all traces of this review"
+FIX (Cloud):
+  - Delete the AI conversation from your chat history
+  - Delete the exported PDF from cloud storage if uploaded
+  - Clear browser history for the AI tool's URL
+
+FIX (Local):
+  - Delete all .txt and .md working files from your device
+  - Quit Ollama / LM Studio
+  - If in a VM: delete the VM or wipe its virtual disk
+
+
+================================================================================
+SECTION 7 — GETTING MORE HELP
+================================================================================
+
+If your issue is not listed here:
+
+  1. Re-read WORKFLOW.txt — you may have skipped a step
+     (or open WORKFLOW_VISUALS.md for a visual walkthrough)
+  2. Check examples/ — compare your input quality to the examples
+  3. Try the other AI path (local ↔ cloud) to isolate the problem
+  4. Simplify: run only ONE generation prompt (05, 07, or 08) with your
+     raw template and see if basic output works before running the full pipeline
+
+
+================================================================================
+  END OF TROUBLESHOOTING
+  Performance Review Pack — MATTEBLACK STUDIOS
+================================================================================

@@ -1,0 +1,119 @@
+Disclaimer:
+This example is fictional and for demonstration only.
+It is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+================================================================================
+  EXAMPLE: FORMATTED MANAGER REVIEW INPUT (BEFORE — CLEANED)
+  Anonymous fictional manager — Technology Team Lead
+  By MATTEBLACK STUDIOS — Performance Review Pack
+================================================================================
+
+This is the same input as raw_notes_manager_review_EXAMPLE.txt, reorganized
+into the official template format.
+
+
+--------------------------------------------------------------------------------
+SECTION 1 — BASIC INFORMATION
+--------------------------------------------------------------------------------
+
+Review Type:          Manager Review of Employee
+Review Period:        January 2025 – December 2025
+Employee Name:        A.K.
+Job Title:            Software Engineer II
+Department / Team:    Platform Engineering
+Manager Name:         Team Lead
+Company:              [Technology Organization]
+
+
+--------------------------------------------------------------------------------
+SECTION 2 — OUTPUT PREFERENCES
+--------------------------------------------------------------------------------
+
+Desired Tone:         Formal Corporate
+Output Length:        Detailed (3+ pages)
+Output Format:        Markdown
+
+
+--------------------------------------------------------------------------------
+SECTION 3 — KEY ACHIEVEMENTS
+--------------------------------------------------------------------------------
+
+Achievement 1: Led API v2 migration; shipped on schedule (August 2025) with zero downtime.
+Achievement 2: Reduced production incidents by 40% through logging improvements and 3 bug fixes.
+Achievement 3: Mentored junior developer B.T., who was promoted to mid-level in October 2025.
+Achievement 4: Authored deployment process documentation, reducing new developer onboarding time.
+Achievement 5: On-call response time averaged 12 minutes (team average: 22 minutes).
+
+
+--------------------------------------------------------------------------------
+SECTION 4 — CORE RESPONSIBILITIES PERFORMANCE
+--------------------------------------------------------------------------------
+
+Feature Delivery:   Exceeds — Consistently meets sprint commitments.
+Code Quality:       Exceeds — Thorough PR reviews; caught 2 critical bugs pre-merge.
+Collaboration:      Meets — Strong in team context; quiet in large cross-team meetings.
+Documentation:      Exceeds — Created 4 operational runbooks in 2025.
+
+
+--------------------------------------------------------------------------------
+SECTION 5 — SKILLS AND COMPETENCIES
+--------------------------------------------------------------------------------
+
+Technical Skills:  Strong — Python, Go; actively learning Rust.
+Communication:     Proficient — Excellent written; developing verbal presence in large groups.
+Initiative:        Strong — Proactively improved logging infrastructure without assignment.
+Teamwork:          Strong.
+
+
+--------------------------------------------------------------------------------
+SECTION 6 — CHALLENGES
+--------------------------------------------------------------------------------
+
+Challenge 1: Q2 priority conflict between migration and feature work.
+  Action: Escalated early; resolved through stakeholder meeting.
+  Result: Good judgment demonstrated; migration timeline preserved.
+
+Challenge 2: On-call burnout after 3 incidents in one week (June).
+  Action: Self-identified burnout; took one day off.
+  Result: Returned refreshed; demonstrated self-awareness.
+
+
+--------------------------------------------------------------------------------
+SECTION 7 — AREAS FOR GROWTH
+--------------------------------------------------------------------------------
+
+Growth Area 1: Public speaking and presenting to groups of 50+.
+Growth Area 2: System design at 10x current scale.
+
+
+--------------------------------------------------------------------------------
+SECTION 8 — GOALS FOR NEXT REVIEW PERIOD
+--------------------------------------------------------------------------------
+
+Goal 1: Lead caching layer redesign project (Q1 2026, approved).
+Goal 2: Present at team all-hands (Q2 2026).
+Goal 3: Achieve Rust proficiency for new microservice development.
+
+
+--------------------------------------------------------------------------------
+SECTION 9 — FEEDBACK RECEIVED
+--------------------------------------------------------------------------------
+
+Product Manager: "Most reliable engineer on the platform team."
+Junior Developer B.T.: "Best mentor I've had here."
+Peer Review: "Great coder; could speak up more in architecture discussions."
+
+
+--------------------------------------------------------------------------------
+SECTION 10 — ADDITIONAL CONTEXT
+--------------------------------------------------------------------------------
+
+Overall Rating: Exceeds Expectations
+Recommendation: Eligible for promotion to Senior Engineer — discuss in calibration.
+
+================================================================================
+  END OF FORMATTED INPUT
+================================================================================

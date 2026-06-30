@@ -1,0 +1,105 @@
+Disclaimer:
+This template is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+================================================================================
+  RAW NOTES SCRATCH PAD (OPTIONAL)
+  By MATTEBLACK STUDIOS
+================================================================================
+
+Use this file BEFORE filling out INPUT_performance_review_BLANK.txt.
+Messy bullet points are fine. Capture everything while it is fresh, then
+transfer your notes into the full input template.
+
+See examples/raw_notes_self_review_EXAMPLE.txt for a realistic messy example.
+
+
+--------------------------------------------------------------------------------
+QUICK CAPTURE
+--------------------------------------------------------------------------------
+
+Review type:          [self-review / manager review]
+Review period:
+Your name / employee:
+Job title:
+Team / department:
+
+Tone preference:      [formal / friendly / neutral]
+Length preference:    [concise / standard / detailed]
+
+
+--------------------------------------------------------------------------------
+ACHIEVEMENTS (dump everything — add numbers if you have them)
+--------------------------------------------------------------------------------
+
+-
+-
+-
+
+
+--------------------------------------------------------------------------------
+CORE RESPONSIBILITIES (how did you / they perform?)
+--------------------------------------------------------------------------------
+
+-
+-
+-
+
+
+--------------------------------------------------------------------------------
+SKILLS AND STRENGTHS
+--------------------------------------------------------------------------------
+
+-
+-
+
+
+--------------------------------------------------------------------------------
+CHALLENGES AND HOW THEY WERE HANDLED
+--------------------------------------------------------------------------------
+
+-
+-
+
+
+--------------------------------------------------------------------------------
+GROWTH AREAS / DEVELOPMENT
+--------------------------------------------------------------------------------
+
+-
+-
+
+
+--------------------------------------------------------------------------------
+GOALS FOR NEXT PERIOD
+--------------------------------------------------------------------------------
+
+-
+-
+-
+
+
+--------------------------------------------------------------------------------
+FEEDBACK RECEIVED (positive and constructive)
+--------------------------------------------------------------------------------
+
+-
+-
+
+
+--------------------------------------------------------------------------------
+ANYTHING ELSE
+--------------------------------------------------------------------------------
+
+Awards, metrics, project names, tools, dates, context:
+
+
+
+
+================================================================================
+  NEXT STEP
+  Transfer these notes into templates/INPUT_performance_review_BLANK.txt
+  See WORKFLOW.txt → Phase 1
+================================================================================

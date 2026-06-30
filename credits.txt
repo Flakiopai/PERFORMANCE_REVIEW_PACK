@@ -1,0 +1,118 @@
+================================================================================
+  PERFORMANCE REVIEW PACK — CREDITS
+  By MATTEBLACK STUDIOS
+================================================================================
+
+
+CREATED BY
+──────────
+MATTEBLACK STUDIOS
+https://matteblackstudios.com
+
+
+PACK INFORMATION
+────────────────
+Name:       Performance Review Pack
+Version:    1.0
+Category:   AI Workflow Pack
+License:    MIT License (Modified for Sovereign AI Workflow Packs)
+            See LICENSE for full terms.
+            Copyright (c) 2026 MATTEBLACK STUDIOS
+
+Repository files:
+  README.md, WORKFLOW.txt, WORKFLOW_VISUALS.md, tooling.txt,
+  troubleshooting.txt, SECURITY.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md
+
+
+SOVEREIGN AI DOCTRINE
+──────────────────────
+This pack is built on the following principles:
+
+  - Local-first: Local AI is the recommended default for sensitive work
+  - This pack does not store user data. Cloud AI services may retain inputs.
+    Local AI is required for sensitive or regulated information.
+  - User sovereignty: Your data, your device, your choice of AI path
+  - Transparent: Cloud and local paths are clearly separated and documented
+  - No lock-in: Works with any AI tool that accepts text prompts
+
+
+THIRD-PARTY TOOLS REFERENCED
+─────────────────────────────
+This pack references the following open-source and commercial tools.
+MATTEBLACK STUDIOS is not affiliated with these projects unless noted.
+
+  Ollama              https://ollama.com
+  LM Studio           https://lmstudio.ai
+  AnythingLLM         https://anythingllm.com
+  Pandoc              https://pandoc.org
+  LLM Hub             https://github.com/timmy123/LLM-Hub
+  Google AI Studio    https://aistudio.google.com
+  ChatGPT (OpenAI)    https://chat.openai.com
+  Claude (Anthropic)  https://claude.ai
+  Gemini (Google)     https://gemini.google.com
+  Copilot (Microsoft) https://copilot.microsoft.com
+  Perplexity          https://perplexity.ai
+
+Model references (open-source):
+  Qwen 2.5 (Alibaba Cloud)
+  Llama 3.2 (Meta)
+  Mistral (Mistral AI)
+  Phi-3 (Microsoft)
+
+
+DISCLAIMER
+──────────
+This workflow pack is not legal advice, HR advice, or employment-law guidance.
+Performance reviews can affect compensation, promotion, and employment status.
+Always follow your employer's policies, local laws, and HR requirements when
+using AI-assisted content. Before submitting any AI-assisted content, check
+your employer's AI-use policy. Many organizations require disclosure. All facts,
+metrics, dates, and achievements must be manually verified before submission.
+AI-generated content may contain errors or hallucinations.
+
+See LICENSE for full warranty and liability terms.
+
+This pack does not write your performance review for you — it helps you
+organize, format, and polish your own honest input.
+
+Users are solely responsible for:
+  - The accuracy of all content submitted and produced
+  - Compliance with their employer's review policies
+  - Choosing an appropriate AI path for their data sensitivity requirements
+  - Verifying all facts, numbers, and claims in the final output
+
+MATTEBLACK STUDIOS makes no guarantees regarding employment outcomes,
+compensation decisions, or acceptance of AI-assisted documents by any
+employer or institution.
+
+
+PRIVACY STATEMENT
+─────────────────
+Privacy Note: This pack itself stores no user data and performs no logging.
+However, cloud AI services may store or retain your inputs. Local AI is
+required for sensitive, regulated, or confidential information.
+
+MATTEBLACK STUDIOS does not collect, store, or transmit any user data
+through this pack. All processing occurs on the user's chosen device or
+their chosen third-party AI service. Review your AI provider's privacy
+policy before uploading sensitive content to any cloud service.
+
+
+ACCESSIBILITY NOTE
+──────────────────
+This pack is delivered as plain text and Markdown files. It does not include
+specialized accessible formats (such as tagged PDFs, large-print layouts, or
+screen-reader-optimized documents). Users who rely on assistive technologies
+may need to adapt or convert the content using their own tools.
+
+
+CONTACT
+───────
+MATTEBLACK STUDIOS
+https://matteblackstudios.com
+
+
+================================================================================
+  Performance Review Pack v1.0 — MATTEBLACK STUDIOS
+  Local-first. Privacy-first. Studio-grade.
+================================================================================

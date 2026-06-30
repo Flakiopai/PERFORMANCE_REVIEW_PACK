@@ -1,0 +1,71 @@
+Disclaimer:
+This example is fictional and for demonstration only.
+It is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+================================================================================
+  EXAMPLE: RAW SELF-REVIEW NOTES (BEFORE)
+  Anonymous fictional employee — Retail Shift Supervisor
+  By MATTEBLACK STUDIOS — Performance Review Pack
+================================================================================
+
+NOTE: This is intentionally messy input. This is what a real person might
+actually write before running the prompt pipeline.
+
+
+review type - self review
+period - jan to dec 2025
+name - J.M.
+title - shift supervisor
+store - big box retail location
+manager - store manager
+
+tone - friendly professional
+length - standard 2 pages
+
+ACHIEVEMENTS:
+- trained 6 new hires this year, all passed probation
+- store hit 94% customer satisfaction in my shifts (up from 87% last year)
+- reduced shrinkage on my shifts by like 15% through better floor awareness
+- covered 12 extra shifts when people called out, didn't complain about it
+- helped redesign the backroom organization, saved maybe 20 min per truck unload
+
+RESPONSIBILITIES:
+- opening/closing store - exceeds, never missed an opening in 18 months
+- cash handling - meets, one discrepancy in march ($8, resolved same day)
+- team scheduling - meets, had some conflicts in summer but worked it out
+- customer complaints - exceeds, resolved 23 complaints personally, 21 satisfied
+
+SKILLS:
+- leadership - strong, led team of 8-12 depending on shift
+- communication - proficient, still working on giving harder feedback
+- problem solving - strong, example: fixed scheduling crisis in july
+- teamwork - strong
+
+CHALLENGES:
+- summer staffing shortage, 3 people quit in 2 weeks. i picked up shifts and
+  redid the schedule, got through it without missing coverage
+- new inventory system rollout in september, team was confused. i made a
+  one-page cheat sheet and ran a 30 min training, adoption went fine
+
+GROWTH:
+- giving direct feedback to underperformers - i tend to be too nice
+- taking the ASM certification course - enrolled, exam in february
+
+GOALS:
+- get ASM cert by march 2026
+- get customer sat on my shifts above 95%
+- train 2 more people to shift lead level
+
+FEEDBACK RECEIVED:
+- store manager said im reliable and the team respects me (positive)
+- district manager noted my shrinkage improvement in quarterly review (positive)
+- store manager said i need to document performance issues more formally (constructive)
+
+extra: our store values are "customer first, team always, results matter"
+
+================================================================================
+  END OF RAW NOTES
+================================================================================

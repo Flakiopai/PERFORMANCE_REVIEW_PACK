@@ -1,0 +1,217 @@
+# =============================================================================
+# PERFORMANCE REVIEW PACK — .gitignore
+# MATTEBLACK STUDIOS — Pre-release GitHub configuration
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# macOS
+# -----------------------------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# -----------------------------------------------------------------------------
+# Windows
+# -----------------------------------------------------------------------------
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# -----------------------------------------------------------------------------
+# Linux
+# -----------------------------------------------------------------------------
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+
+# -----------------------------------------------------------------------------
+# VS Code / Cursor / JetBrains
+# -----------------------------------------------------------------------------
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json.example
+.cursor/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# -----------------------------------------------------------------------------
+# Python
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv/
+venv/
+ENV/
+env/
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+pip-log.txt
+pip-delete-this-directory.txt
+*.cover
+.hypothesis/
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# -----------------------------------------------------------------------------
+# Node.js
+# -----------------------------------------------------------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-store/
+.npm/
+.yarn/
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+.parcel-cache/
+.next/
+.nuxt/
+dist/
+out/
+.cache/
+
+# -----------------------------------------------------------------------------
+# AI workflow / local working artifacts (user-generated — never commit)
+# -----------------------------------------------------------------------------
+review.md
+review.pdf
+*_review_working.*
+*_performance_review.*
+completed_*.txt
+completed_*.md
+my_review.*
+draft_review.*
+prompts_used_log.txt
+raw_notes.txt
+INPUT_performance_review_COMPLETED.*
+*.chat
+*.conversation
+chat_exports/
+ai_outputs/
+working_files/
+scratch/
+
+# -----------------------------------------------------------------------------
+# Logs, temp, cache
+# -----------------------------------------------------------------------------
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.backup
+*.old
+*.orig
+.cache/
+cache/
+
+# -----------------------------------------------------------------------------
+# Secrets and credentials
+# -----------------------------------------------------------------------------
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+credentials.json
+*.credentials
+api_keys/
+.secrets
+
+# -----------------------------------------------------------------------------
+# Obsidian / vault / personal knowledge bases
+# -----------------------------------------------------------------------------
+.obsidian/
+.obsidian-*/
+**/vault/
+**/*[Vv]ault*/
+**/.trash/
+**/.stversions/
+
+# -----------------------------------------------------------------------------
+# System-specific / local environment paths (do not commit)
+# -----------------------------------------------------------------------------
+/Volumes/
+/Users/*/
+/private/
+.Spotlight-V100
+.DocumentRevisions-V100
+
+# -----------------------------------------------------------------------------
+# Pandoc / PDF build artifacts
+# -----------------------------------------------------------------------------
+*.aux
+*.out
+*.toc
+*.fdb_latexmk
+*.fls
+*.synctex.gz
+
+# -----------------------------------------------------------------------------
+# OS package managers
+# -----------------------------------------------------------------------------
+.brew/
+homebrew/

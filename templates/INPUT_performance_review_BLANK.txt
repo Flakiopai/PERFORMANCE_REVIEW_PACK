@@ -1,0 +1,195 @@
+Disclaimer:
+This template is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+================================================================================
+  PERFORMANCE REVIEW INPUT TEMPLATE (BLANK)
+  By MATTEBLACK STUDIOS
+================================================================================
+
+INSTRUCTIONS:
+  Fill out every section below. Bullet points are fine. Be honest and specific.
+  The more detail you provide, the better your final review will be.
+  Do not worry about grammar — the AI will handle that.
+  Save this file when complete, then copy your content into the prompts/ folder
+  pipeline. See WORKFLOW.txt or WORKFLOW_VISUALS.md for the full process.
+
+
+--------------------------------------------------------------------------------
+SECTION 1 — BASIC INFORMATION
+--------------------------------------------------------------------------------
+
+Review Type:          [ ] Self-Review    [ ] Manager Review of Employee
+Review Period:        [e.g., January 2025 – December 2025]
+Review Date:          [Date of review submission — optional]
+Employee Name:        [Your name or employee name — or use initials for privacy]
+Job Title:            [e.g., Senior Account Manager]
+Department / Team:    [e.g., Sales — Enterprise Division]
+Manager Name:         [Or "N/A" for self-review]
+Reviewer Name:        [Manager or reviewer name — for manager reviews only]
+Company / Organization: [Or use a generic label for privacy]
+
+
+--------------------------------------------------------------------------------
+SECTION 2 — OUTPUT PREFERENCES
+--------------------------------------------------------------------------------
+
+Desired Tone:         [ ] Formal Corporate   [ ] Friendly Professional   [ ] Neutral
+Output Length:        [ ] Concise (1 page)   [ ] Standard (2 pages)   [ ] Detailed (3+ pages)
+Output Format:        [ ] Markdown   [ ] Plain Text   [ ] PDF-ready document
+
+
+--------------------------------------------------------------------------------
+SECTION 3 — KEY ACHIEVEMENTS
+--------------------------------------------------------------------------------
+
+List your top achievements this review period. Include numbers where possible.
+
+Achievement 1:
+  [What you did, when, and what the result was]
+
+Achievement 2:
+  [What you did, when, and what the result was]
+
+Achievement 3:
+  [What you did, when, and what the result was]
+
+Achievement 4 (optional):
+  [What you did, when, and what the result was]
+
+Achievement 5 (optional):
+  [What you did, when, and what the result was]
+
+
+--------------------------------------------------------------------------------
+SECTION 4 — CORE RESPONSIBILITIES PERFORMANCE
+--------------------------------------------------------------------------------
+
+How did you or the employee perform against core job duties?
+
+Duty 1: [Job responsibility]
+  Performance: [Exceeds / Meets / Developing expectations]
+  Notes: [Specific examples]
+
+Duty 2: [Job responsibility]
+  Performance: [Exceeds / Meets / Developing expectations]
+  Notes: [Specific examples]
+
+Duty 3: [Job responsibility]
+  Performance: [Exceeds / Meets / Developing expectations]
+  Notes: [Specific examples]
+
+Duty 4 (optional): [Job responsibility]
+  Performance: [Exceeds / Meets / Developing expectations]
+  Notes: [Specific examples]
+
+
+--------------------------------------------------------------------------------
+SECTION 5 — SKILLS AND COMPETENCIES
+--------------------------------------------------------------------------------
+
+Rate honestly. Add examples for each.
+
+Technical Skills / Job-Specific Skills:
+  [Skill] — [Rating: Strong / Proficient / Developing] — [Example]
+
+Communication:
+  [Rating: Strong / Proficient / Developing] — [Example]
+
+Leadership / Initiative:
+  [Rating: Strong / Proficient / Developing] — [Example]
+
+Problem-Solving:
+  [Rating: Strong / Proficient / Developing] — [Example]
+
+Teamwork / Collaboration:
+  [Rating: Strong / Proficient / Developing] — [Example]
+
+
+--------------------------------------------------------------------------------
+SECTION 6 — CHALLENGES AND HOW YOU HANDLED THEM
+--------------------------------------------------------------------------------
+
+Challenge 1:
+  Situation:  [What happened]
+  Action:     [What you did]
+  Result:     [What changed]
+
+Challenge 2 (optional):
+  Situation:  [What happened]
+  Action:     [What you did]
+  Result:     [What changed]
+
+
+--------------------------------------------------------------------------------
+SECTION 7 — AREAS FOR GROWTH / DEVELOPMENT
+--------------------------------------------------------------------------------
+
+Be honest. Frame these as opportunities, not failures.
+
+Growth Area 1: [e.g., Public speaking, time management, technical skill]
+  Why it matters: [How developing this would help you and the team]
+  Steps you are taking: [What you are already doing to improve]
+
+Growth Area 2 (optional):
+  Why it matters:
+  Steps you are taking:
+
+
+--------------------------------------------------------------------------------
+SECTION 8 — GOALS FOR NEXT REVIEW PERIOD
+--------------------------------------------------------------------------------
+
+Goal 1: [Specific, measurable goal]
+  How you will achieve it: [Plan]
+  Success looks like: [Measurable outcome]
+
+Goal 2: [Specific, measurable goal]
+  How you will achieve it: [Plan]
+  Success looks like: [Measurable outcome]
+
+Goal 3 (optional):
+  How you will achieve it:
+  Success looks like:
+
+
+--------------------------------------------------------------------------------
+SECTION 9 — FEEDBACK RECEIVED
+--------------------------------------------------------------------------------
+
+Positive feedback received this period:
+  [From whom (role only, not name if privacy needed) — what they said]
+
+Constructive feedback received:
+  [From whom — what they said — how you responded]
+
+
+--------------------------------------------------------------------------------
+SECTION 10 — ADDITIONAL CONTEXT (OPTIONAL)
+--------------------------------------------------------------------------------
+
+Anything else the AI should know to write an accurate, high-quality review:
+
+  - Industry-specific terminology or acronyms to use
+  - Company values or competencies your review should align with
+  - Specific review format required by your employer
+  - Anything you want emphasized or de-emphasized
+  - Awards, certifications, or recognitions received this period
+
+Additional notes:
+  [Free text]
+
+MANAGER REVIEW ONLY (skip for self-reviews):
+
+Overall Rating:       [Exceeds / Meets / Developing expectations]
+Recommendation:       [e.g., eligible for promotion — discuss in calibration]
+Manager support planned: [Resources, coaching, or development you will provide]
+
+
+================================================================================
+  END OF TEMPLATE
+  Save this file before proceeding to the prompt pipeline.
+  Performance Review Pack — MATTEBLACK STUDIOS
+================================================================================

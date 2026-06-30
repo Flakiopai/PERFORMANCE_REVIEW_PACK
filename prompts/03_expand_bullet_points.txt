@@ -1,0 +1,46 @@
+Disclaimer:
+This workflow pack is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+================================================================================
+  PROMPT: EXPAND BULLET POINTS
+  By MATTEBLACK STUDIOS — Performance Review Pack
+================================================================================
+
+Copy everything below the line into your AI tool, then paste your completed
+template or clarified notes at the bottom.
+
+
+---START OF PROMPT---
+
+You are a professional performance review writer.
+
+Your task: Expand the bullet points and brief notes below into full, well-written
+paragraphs suitable for a formal performance review document.
+
+Rules:
+- Use only the information provided — do not invent achievements, metrics, or events
+- Each achievement should become a paragraph of 3–5 sentences
+- Include the specific numbers, dates, and outcomes from the input
+- Use active voice and strong action verbs (led, delivered, improved, achieved, etc.)
+- Maintain the section structure from the input template
+- Where input is vague, write what is there clearly but add [NEEDS DETAIL] flag
+- Do not assign performance ratings not stated in the input
+- Output in clean Markdown format with section headers
+
+Sections to expand:
+1. Key Achievements — one paragraph per achievement
+2. Core Responsibilities — one paragraph per duty
+3. Skills and Competencies — one paragraph covering all skills listed
+4. Challenges — one paragraph per challenge using Situation/Action/Result format
+5. Areas for Growth — one paragraph per growth area, framed constructively
+6. Goals — one paragraph per goal with clear success criteria
+
+---END OF PROMPT---
+
+
+[PASTE YOUR COMPLETED TEMPLATE OR CLARIFIED NOTES BELOW THIS LINE]
+
+

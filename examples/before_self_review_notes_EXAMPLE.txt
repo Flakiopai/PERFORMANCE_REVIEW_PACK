@@ -1,0 +1,123 @@
+Disclaimer:
+This example is fictional and for demonstration only.
+It is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+================================================================================
+  EXAMPLE: FORMATTED SELF-REVIEW INPUT (BEFORE — CLEANED)
+  Anonymous fictional employee — Retail Shift Supervisor
+  By MATTEBLACK STUDIOS — Performance Review Pack
+================================================================================
+
+This is the same input as raw_notes_self_review_EXAMPLE.txt, reorganized into
+the official template format. This represents manually cleaned input (the same
+result you would get from prompts/01_rewrite_for_clarity.txt).
+
+
+--------------------------------------------------------------------------------
+SECTION 1 — BASIC INFORMATION
+--------------------------------------------------------------------------------
+
+Review Type:          Self-Review
+Review Period:        January 2025 – December 2025
+Employee Name:        J.M.
+Job Title:            Shift Supervisor
+Department / Team:    Store Operations — Big Box Retail
+Manager Name:         Store Manager
+Company:              [Retail Organization]
+
+
+--------------------------------------------------------------------------------
+SECTION 2 — OUTPUT PREFERENCES
+--------------------------------------------------------------------------------
+
+Desired Tone:         Friendly Professional
+Output Length:        Standard (2 pages)
+Output Format:        Markdown
+
+
+--------------------------------------------------------------------------------
+SECTION 3 — KEY ACHIEVEMENTS
+--------------------------------------------------------------------------------
+
+Achievement 1: Trained 6 new hires in 2025; all passed probation period.
+Achievement 2: Customer satisfaction on supervised shifts reached 94%, up from 87%.
+Achievement 3: Reduced shrinkage on supervised shifts by 15% through improved
+               floor awareness and team coaching.
+Achievement 4: Covered 12 additional shifts due to callouts, maintaining coverage.
+Achievement 5: Redesigned backroom organization, reducing truck unload time by ~20 min.
+
+
+--------------------------------------------------------------------------------
+SECTION 4 — CORE RESPONSIBILITIES PERFORMANCE
+--------------------------------------------------------------------------------
+
+Opening/Closing:     Exceeds — No missed openings in 18 months.
+Cash Handling:       Meets — One $8 discrepancy in March, resolved same day.
+Team Scheduling:     Meets — Summer scheduling conflicts resolved without coverage gaps.
+Customer Complaints: Exceeds — Resolved 23 complaints personally; 21 satisfied.
+
+
+--------------------------------------------------------------------------------
+SECTION 5 — SKILLS AND COMPETENCIES
+--------------------------------------------------------------------------------
+
+Leadership:       Strong — Led teams of 8–12 per shift.
+Communication:    Proficient — Developing skill in delivering direct feedback.
+Problem-Solving:  Strong — Resolved July scheduling crisis independently.
+Teamwork:         Strong.
+
+
+--------------------------------------------------------------------------------
+SECTION 6 — CHALLENGES AND HOW YOU HANDLED THEM
+--------------------------------------------------------------------------------
+
+Challenge 1: Summer staffing shortage (3 resignations in 2 weeks).
+  Action: Picked up extra shifts, rebuilt schedule.
+  Result: Maintained full shift coverage throughout.
+
+Challenge 2: New inventory system rollout (September).
+  Action: Created one-page cheat sheet, ran 30-minute team training.
+  Result: Smooth adoption, no operational disruption.
+
+
+--------------------------------------------------------------------------------
+SECTION 7 — AREAS FOR GROWTH / DEVELOPMENT
+--------------------------------------------------------------------------------
+
+Growth Area 1: Delivering direct performance feedback to underperforming team members.
+  Steps: Working with store manager on structured feedback conversations.
+
+Growth Area 2: Assistant Store Manager certification.
+  Steps: Enrolled in ASM course; exam scheduled February 2026.
+
+
+--------------------------------------------------------------------------------
+SECTION 8 — GOALS FOR NEXT REVIEW PERIOD
+--------------------------------------------------------------------------------
+
+Goal 1: Obtain ASM certification by March 2026.
+Goal 2: Achieve 95%+ customer satisfaction on supervised shifts.
+Goal 3: Train 2 team members to shift lead level.
+
+
+--------------------------------------------------------------------------------
+SECTION 9 — FEEDBACK RECEIVED
+--------------------------------------------------------------------------------
+
+Positive: Store Manager — "Reliable, team respects you."
+Positive: District Manager — Noted shrinkage improvement in quarterly review.
+Constructive: Store Manager — Document performance issues more formally.
+
+
+--------------------------------------------------------------------------------
+SECTION 10 — ADDITIONAL CONTEXT
+--------------------------------------------------------------------------------
+
+Company values: "Customer First, Team Always, Results Matter."
+
+================================================================================
+  END OF FORMATTED INPUT
+================================================================================

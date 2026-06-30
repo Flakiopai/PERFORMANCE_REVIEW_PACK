@@ -1,0 +1,75 @@
+Disclaimer:
+This example is fictional and for demonstration only.
+It is not legal advice or HR advice.
+Verify all facts before submission.
+Check your employer's AI-use policy before submitting AI-assisted content.
+AI-generated content may contain errors or hallucinations.
+
+================================================================================
+  EXAMPLE: RAW MANAGER REVIEW NOTES (BEFORE)
+  Anonymous fictional manager — Technology Team Lead
+  By MATTEBLACK STUDIOS — Performance Review Pack
+================================================================================
+
+NOTE: Intentionally messy manager input for a direct report evaluation.
+
+
+manager review for employee
+period: 2025
+employee: A.K.
+title: software engineer II
+team: platform engineering
+my name: team lead
+
+tone: formal corporate
+length: detailed
+
+PERFORMANCE SUMMARY:
+solid year. AK delivered the api migration on time, big win for the team.
+also fixed a bunch of tech debt that was causing prod incidents. good collaborator.
+
+ACHIEVEMENTS:
+- led api v2 migration, shipped on schedule (aug 2025), zero downtime
+- reduced prod incidents by 40% through logging improvements and 3 bug fixes
+- mentored 1 junior dev (B.T.) who got promoted to mid-level in october
+- wrote internal docs for deployment process, cut onboarding time for new devs
+- participated in on-call rotation, avg response time 12 min (team avg 22 min)
+
+RESPONSIBILITIES:
+- feature delivery - exceeds, consistently hits sprint commitments
+- code quality - exceeds, pr reviews are thorough, caught 2 critical bugs pre-merge
+- collaboration - meets, sometimes quiet in cross-team meetings
+- documentation - exceeds, created 4 runbooks this year
+
+COMPETENCIES:
+- technical skills - strong, python and go, learning rust
+- communication - proficient, written is great, verbal in large groups needs work
+- initiative - strong, proactively fixed logging without being asked
+- teamwork - strong
+
+CHALLENGES:
+- q2 priority conflict between migration and feature work. AK escalated early,
+  we resolved with stakeholder meeting. good judgment.
+- on-call burnout in june after 3 incidents in one week. took a day off,
+  came back fine. self-aware about limits.
+
+DEVELOPMENT:
+- public speaking / presenting to larger groups (50+ people)
+- system design for larger scale (current designs work but not at 10x)
+
+GOALS FOR NEXT YEAR:
+- lead the caching layer redesign project (approved for q1 2026)
+- present at team all-hands in q2
+- complete rust proficiency for new microservice
+
+OVERALL RATING: exceeds expectations
+RECOMMENDATION: eligible for promotion to senior engineer, discuss in cal review
+
+FEEDBACK FROM OTHERS:
+- product manager: "AK is the most reliable engineer on the platform team"
+- junior dev B.T.: "best mentor ive had here"
+- peer review: "great coder, could speak up more in architecture discussions"
+
+================================================================================
+  END OF RAW MANAGER NOTES
+================================================================================
